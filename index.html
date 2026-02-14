@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mai Ghazal | Data Analyst Portfolio</title>
+    <meta name="description" content="Portfolio of Mai Ghazal, a Data Analyst and Computer Engineering student specializing in Power BI, SQL, Python, and Excel.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+<body>
+    <nav class="navbar glass">
+        <div class="container">
+            <a href="#" class="logo">MG<span>.</span></a>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="nav-toggle" id="mobile-menu">
+                <i data-lucide="menu"></i>
+            </div>
+        </div>
+    </nav>
+
+    <header id="home" class="hero-section">
+        <div class="container hero-content">
+            <div class="hero-text">
+                <span class="badge">Computer Engineering student & Data Analyst</span>
+                <h1>Transforming Raw Data into <span class="highlight">Actionable Insights.</span></h1>
+                <p>Hi, I'm Mai Ghazal. I specialize in turning complex datasets into strategic business decisions through SQL, Python, and interactive dashboards.</p>
+                <div class="hero-btns">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Let's Talk</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="data-sphere"></div>
+            </div>
+        </div>
+    </header>
+
+    <section id="about" class="about-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>About Me</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text">
+                    <p>As a Computer Engineering student, I bring a strong technical foundation to the world of Data Analytics. I am passionate about Business Intelligence and the power of data to drive growth and efficiency.</p>
+                    <p>I focus on building hands-on projects that cover the entire data lifecycle: from cleaning and pipelines to visualization and case studies. My goal is to create recruiter-friendly solutions that demonstrate clear business value.</p>
+                </div>
+                <div class="about-stats">
+                    <div class="stat-card glass">
+                        <i data-lucide="code-2"></i>
+                        <h3>Engineering</h3>
+                        <p>Tech-focused</p>
+                    </div>
+                    <div class="stat-card glass">
+                        <i data-lucide="bar-chart-3"></i>
+                        <h3>Analytics</h3>
+                        <p>Insights-driven</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="skills" class="skills-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Technical Skills</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="skills-grid">
+                <div class="skill-category">
+                    <div class="skill-icon"><i data-lucide="database"></i></div>
+                    <h3>Data Handling</h3>
+                    <p>SQL (PostgreSQL, MySQL), Excel</p>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i data-lucide="terminal"></i></div>
+                    <h3>Programming</h3>
+                    <p>Python (Pandas, NumPy, Matplotlib)</p>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i data-lucide="layout-dashboard"></i></div>
+                    <h3>Visualization</h3>
+                    <p>Power BI, Tableau, Excel Dashboards</p>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-icon"><i data-lucide="settings"></i></div>
+                    <h3>Methodology</h3>
+                    <p>Data Cleaning, Exploratory Data Analysis (EDA)</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="projects" class="projects-section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Featured Projects</h2>
+                <div class="underline"></div>
+            </div>
+            <div class="projects-grid" id="project-container">
+                <!-- Projects will be injected via script.js -->
+            </div>
+        </div>
+    </section>
+
+    <section id="contact" class="contact-section">
+        <div class="container">
+            <div class="contact-card glass">
+                <h2>Get In Touch</h2>
+                <p>I'm open to collaborations and opportunities in Data Analytics.</p>
+                <div class="contact-links">
+                    <a href="mailto:mmai57491@gmail.com" class="contact-item">
+                        <i data-lucide="mail"></i>
+                        <span>Email</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/mai-ghazal-374b2134b" target="_blank" class="contact-item">
+                        <i data-lucide="linkedin"></i>
+                        <span>LinkedIn</span>
+                    </a>
+                    <a href="https://github.com/mmai57491-droid" target="_blank" class="contact-item">
+                        <i data-lucide="github"></i>
+                        <span>GitHub</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Mai Ghazal. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+      lucide.createIcons();
+    </script>
+</body>
+</html>
